@@ -1,0 +1,2 @@
+# DIK
+bu ding
